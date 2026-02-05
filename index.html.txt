@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giới thiệu bản thân</title>
+    <link rel="stylesheet" href="bac.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<header class="header">
+    <img src="27109010-38c4-4b01-9023-7665c324fda5.jpg" alt="Ảnh đại diện">
+    <h1>Nguyễn Thanh Bắc</h1>
+</header>
+<section class="banner">
+    <h2>Self Information</h2>
+    <p class="intro">
+        Hi guys! Mình là Bắc, học sinh lớp 12B4 - Trường THPT Lê Hoàn.
+        Mình thích bóng chuyền, học Thiết kế và khám phá những điều mới mỗi ngày.
+    </p>
+</section>
+<main class="content">
+    <div class="card">
+        <div class="gallery">
+            <img src="8e9a022e-6157-48db-81e3-f2c375c8ef47.jpg">
+            <img src="735aa16b-a45e-4f45-b7ac-49ba71f1ad25.jpg">
+        </div>
+        <h3>Cuộc sống ở trường</h3>
+        <p>
+            Nơi mình học tập, tham gia hoạt động và tạo ra nhiều kỷ niệm cùng bạn bè và thầy cô.
+        </p>
+    </div>
+    <div class="card">
+        <div class="gallery">
+            <img src="bce06022-c3ac-40e7-bf26-741d8558ca0a.jpg">
+            <img src="49f3d20c-fe90-4b65-b7f6-94810615404b.jpg">
+        </div>
+        <h3>Cuộc sống học đường/h3>
+        <p>
+            
+nơi mình  theo đuổi sở thích cá nhân mỗi ngày.
+        </p>
+    </div>
+</main>
+<footer class="footer">
+    <a href="https://www.facebook.com/bac.nguyenthanh.794/about?locale=vi_VN" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/nguyen_thanhbac/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </footer>
+<div class="img-modal" id="imgModal">
+    <img id="modalImg">
+</div>
+<script>
+    const modal = document.getElementById("imgModal");
+    const modalImg = document.getElementById("modalImg");
+    document.querySelectorAll(".gallery img").forEach(img => {
+        img.addEventListener("click", () => {
+            modal.classList.add("show");
+            modalImg.src = img.src;
+        });
+    });
+    modal.addEventListener("click", () => {
+        modal.classList.remove("show");
+    });
+</script>
+</body>
+</html>
